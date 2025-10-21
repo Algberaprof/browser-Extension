@@ -1,0 +1,147 @@
+*{
+     font-family:"Noto Sans", sans-serif;
+     
+}
+.app {
+    width: 100%;
+}
+body{
+    background: hsl(217, 61%, 90%);
+}
+.container {
+    border: 1px solid white;
+    border-radius: 10px;
+    background: white;
+    padding: 5px;
+    width: 95%;
+    margin: auto;
+    position: relative;
+}
+.logo {
+    margin-left: 2%;
+}
+.moon {
+    border: 1px solid hsl(0, 0%, 93%);
+    border-radius: 10px;
+    padding: 10px;
+    background: hsl(0, 0%, 93%);
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+ .exte{
+    text-align: center;
+ }
+.header {
+    text-align: center;
+    font-size: 21px;
+}
+.hdb button.active {
+    background: hsl(3, 77%, 44%);
+    color: white;
+    width: 70px;
+}
+.hdb button {
+   border: 1px solid hsl(0, 0%, 78%); 
+   padding: 10px;
+   border-radius: 20px;
+   background: white;
+   width: 90px;
+}
+.allcnt {
+    margin: 10% auto;
+    
+}
+.content {
+    border: 1px solid hsl(0, 0%, 78%);
+    border-radius: 20px;
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 5px;
+}
+
+p {
+   color: rgb(107, 106, 106);
+   font-size: small;
+   padding: auto 50px;
+}
+.con-con{
+    display: flex;
+    gap: 10px;
+    padding: 15px 15px;
+}
+.con-con h4{
+    margin:0;
+    padding-bottom: 10px;
+
+}
+.con-con p{ 
+    margin: 0;
+}
+.cnt button {
+    border: 2px solid hsl(0, 0%, 93%);
+    padding: 5px;
+    border-radius: 20px;
+    background: white;
+    width: 85px;
+    margin: auto 5%;
+}
+    
+@media screen and (min-width: 700px) {
+ 
+    .container {
+        width: 90%;
+    }
+    .Extention{
+        display: flex;
+        justify-content: space-between;
+        margin: 20px auto;
+        width: 90%;
+
+    }
+    .Extention .header h2{
+        margin: 0; 
+        padding: 0;
+    }
+    .header {
+    }
+    .exte {
+    }
+    .allcnt {
+        width: 80%;
+        gap: 5%;
+        display: flex;
+        flex-wrap: wrap;
+        
+    }
+    .content {
+        width: 42%;
+        margin-bottom: 5%;
+    }
+}
+@media screen and (min-width: 1024px) {
+    .app {
+        width: 100%;
+        /* margin-left: 20%; */
+    }
+    .container {
+        width: 80%;
+    }
+    .Extention{
+        width: 80%;
+    }
+    
+    .exte {
+    }
+    .allcnt {
+        width: 80%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5%;
+    }
+    .content {
+        width: 28%;
+        margin-left: 10px;
+    }
+}
